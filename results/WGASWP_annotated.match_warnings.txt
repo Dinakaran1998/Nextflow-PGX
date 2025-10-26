@@ -1,0 +1,8 @@
+chr10:94842866
+	Discarding genotype at this position because GT field indicates heterozygous (0/1) but AD field indicates homozygous (0,53)
+chr12:21176804
+	Discarding genotype at this position because GT field indicates heterozygous (0|1) but AD field indicates homozygous (0,43)
+chr7:99672916
+	Discarding genotype at this position because GT field indicates heterozygous (0/1) but AD field indicates homozygous (0,7)
+chr8:18400806
+	Discarding genotype at this position because GT field indicates heterozygous (0/1) but AD field indicates homozygous (0,230)
